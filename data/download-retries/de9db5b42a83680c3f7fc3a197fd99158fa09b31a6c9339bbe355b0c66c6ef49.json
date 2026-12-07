@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "recordType": "source-download-retry",
   "id": "de9db5b42a83680c3f7fc3a197fd99158fa09b31a6c9339bbe355b0c66c6ef49",
-  "cachedAt": "2026-12-06T12:18:03Z",
+  "cachedAt": "2026-12-07T13:56:06Z",
   "originRunId": "qwen3-39051987553",
   "sourceUrl": "https://eur-lex.europa.eu/eli/reg_del/2024/1774/oj/eng",
   "candidate": {
@@ -27,11 +27,11 @@
     "controllerCommit": "60ca667e8d47be3498b04c24c5ef9f109ef471a5",
     "phase": "prepare"
   },
-  "lastAttemptAt": "2026-12-06T12:18:03Z",
-  "attempts": 42,
+  "lastAttemptAt": "2026-12-07T13:56:06Z",
+  "attempts": 43,
   "lastError": "Source document is unavailable or incomplete: JavaScript/bot challenge page; retry the document download",
   "foundIn": {
-    "runId": "47648443498",
+    "runId": "47835940636",
     "controllerCommit": "260d41e0628349869f2e970e02c54febdae4aaca",
     "phase": "retry-downloads"
   },
