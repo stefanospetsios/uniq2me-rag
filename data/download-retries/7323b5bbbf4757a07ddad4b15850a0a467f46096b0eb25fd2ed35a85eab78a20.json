@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "recordType": "source-download-retry",
   "id": "7323b5bbbf4757a07ddad4b15850a0a467f46096b0eb25fd2ed35a85eab78a20",
-  "cachedAt": "2026-12-05T12:17:33Z",
+  "cachedAt": "2026-12-07T13:52:55Z",
   "originRunId": "qwen3-39027246178",
   "sourceUrl": "https://eur-lex.europa.eu/legal-content/En/TXT/?uri=CELEX%3A32022R2554",
   "candidate": {
@@ -27,11 +27,11 @@
     "controllerCommit": "d89be5fa1db8a5d843a884c3c22f6358220c8789",
     "phase": "prepare"
   },
-  "lastAttemptAt": "2026-12-05T12:17:33Z",
-  "attempts": 45,
+  "lastAttemptAt": "2026-12-07T13:52:55Z",
+  "attempts": 46,
   "lastError": "Source document is unavailable or incomplete: JavaScript/bot challenge page; retry the document download",
   "foundIn": {
-    "runId": "47518828576",
+    "runId": "47835350228",
     "controllerCommit": "259b6bb4b6ffab35523286690e181673f198bb81",
     "phase": "retry-downloads"
   },
