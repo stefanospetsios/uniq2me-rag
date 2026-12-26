@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "cachedAt": "2026-12-26T10:22:06Z",
+  "originRunId": "51933965317",
+  "source": {
+    "id": "7-source-1",
+    "type": "law",
+    "title": "Regulation (EU) 2022/2554 of the European Parliament and of the Council on digital operational resilience in the financial sector (DORA)",
+    "publisher": "European Union",
+    "url": "https://eur-lex.europa.eu/legal-content/En/TXT/?uri=CELEX%3A32022R2554",
+    "language": "en",
+    "jurisdiction": "European Union",
+    "applicability": "Core legal instrument establishing incident reporting obligations under DORA Articles 14, 19-23",
+    "publicationDate": null,
+    "effectiveDate": null,
+    "redistribution": "metadata-and-short-passages",
+    "sourceStatus": "fetched-awaiting-passage-check",
+    "byteDigest": "sha256:1c4626ffa40ca1910ecbd97e1d881f0d779b3ec16a7f284b6d521924df7302f7",
+    "textDigest": "sha256:cf95e4834c1375dc3c0e6451d1253bc2401c91ed367cd269f47eff3efa9f6518",
+    "finalUrl": "https://eur-lex.europa.eu/legal-content/En/TXT/?uri=CELEX%3A32022R2554",
+    "retrievedAt": "2026-12-26T10:22:06Z",
+    "contentType": "text/html; charset=UTF-8",
+    "snapshotPath": "source-1c4626ffa40ca1910ecbd97e1d881f0d779b3ec16a7f284b6d521924df7302f7.bin",
+    "textPath": "source-cf95e4834c1375dc3c0e6451d1253bc2401c91ed367cd269f47eff3efa9f6518.txt"
+  },
+  "files": {
+    "snapshots/source-1c4626ffa40ca1910ecbd97e1d881f0d779b3ec16a7f284b6d521924df7302f7.bin": "sha256:1c4626ffa40ca1910ecbd97e1d881f0d779b3ec16a7f284b6d521924df7302f7",
+    "snapshots/source-cf95e4834c1375dc3c0e6451d1253bc2401c91ed367cd269f47eff3efa9f6518.txt": "sha256:cf95e4834c1375dc3c0e6451d1253bc2401c91ed367cd269f47eff3efa9f6518"
+  },
+  "recordType": "source-document",
+  "sourceUrl": "https://eur-lex.europa.eu/legal-content/En/TXT/?uri=CELEX%3A32022R2554",
+  "language": "en",
+  "retrievedAt": "2026-12-26T10:22:06Z",
+  "foundIn": {
+    "runId": "51933965317",
+    "sourceOriginRunId": "51933965317",
+    "controllerCommit": "259b6bb4b6ffab35523286690e181673f198bb81",
+    "recordedAt": "2026-12-26T10:22:06Z",
+    "webRecheckedThisRun": true,
+    "phase": "retry-downloads",
+    "frameworkId": null,
+    "task": null
+  },
+  "originalText": "  \n \n \n \n \n \n \n \n \n \n \n \n \n \n        \n\n        \n\n        \n\n        \n\n        \n        \n\n        \n \n \n \n \n                \n\n            \n \n \n        \n\n        \n \n\n\n \n \n \n \n \n \n\n\n\n \n \n \n \n \n\n \n \n \n \nRegulation - 2022/2554 - EN - DORA - EUR-Lex\n \n \n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+  "excerptKind": "fetched-document-excerpt",
+  "excerptTruncated": true,
+  "filters": {
+    "languages": [
+      "en"
+    ],
+    "scopeIds": [
+      "7"
+    ],
+    "phases": [
+      "retry-downloads"
+    ],
+    "status": "fetched-awaiting-passage-check",
+    "publisher": "European Union",
+    "host": "eur-lex.europa.eu"
+  }
+}
