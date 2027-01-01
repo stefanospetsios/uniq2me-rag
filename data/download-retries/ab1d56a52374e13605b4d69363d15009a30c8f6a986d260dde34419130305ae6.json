@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "recordType": "source-download-retry",
   "id": "ab1d56a52374e13605b4d69363d15009a30c8f6a986d260dde34419130305ae6",
-  "cachedAt": "2026-12-31T11:21:37Z",
+  "cachedAt": "2027-01-01T11:34:04Z",
   "originRunId": "qwen3-39051987553",
   "sourceUrl": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj/eng",
   "candidate": {
@@ -27,11 +27,11 @@
     "controllerCommit": "60ca667e8d47be3498b04c24c5ef9f109ef471a5",
     "phase": "prepare"
   },
-  "lastAttemptAt": "2026-12-31T11:21:37Z",
-  "attempts": 73,
+  "lastAttemptAt": "2027-01-01T11:34:04Z",
+  "attempts": 74,
   "lastError": "Source document is unavailable or incomplete: JavaScript/bot challenge page; retry the document download",
   "foundIn": {
-    "runId": "52955461655",
+    "runId": "53132625426",
     "controllerCommit": "260d41e0628349869f2e970e02c54febdae4aaca",
     "phase": "retry-downloads"
   },
